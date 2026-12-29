@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "source": "kimi-code-stop-hook",
+  "session_id": "session_1117fa8c-02b0-4dd6-9add-9ca11be31a9b",
+  "turn_id": "2",
+  "completed_at": "2026-12-29T06:40:43.486Z",
+  "finish_reason": "completed",
+  "redactions": 0,
+  "prompt": "<notification id=\"task:bash-l8x0t4rh:killed\" category=\"task\" type=\"task.killed\" source_kind=\"background_task\" source_id=\"bash-l8x0t4rh\">\nTitle: Background process killed\nSeverity: warning\nWall time: 844.550 seconds\nBash: git clone --depth 1 https://github.com/openwall/john.git .zi… was stopped. Reason: GitHub 克隆长时间无进展，改为本地生成 PKZIP 哈希\n<output-file path=\"/home/lep/.kimi-code/sessions/wm_9772a7cb-5a3c-400e-b968-c9d32d1f5b5d/session_1117fa8c-02b0-4dd6-9add-9ca11be31a9b/agents/main/tasks/bash-l8x0t4rh/output.log\" bytes=\"37\">\nRead the output file to retrieve the result: /home/lep/.kimi-code/sessions/wm_9772a7cb-5a3c-400e-b968-c9d32d1f5b5d/session_1117fa8c-02b0-4dd6-9add-9ca11be31a9b/agents/main/tasks/bash-l8x0t4rh/output.log\n</output-file>\n</notification>",
+  "response": ""
+}
